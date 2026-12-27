@@ -1,0 +1,39 @@
+*.iml
+.idea/
+.gradle/
+.kotlin/
+build/
+local.properties
+*.jks
+*.keystore
+
+# Android packages
+*.apk
+*.aab
+*.apks
+
+# Signing credentials
+*.jks
+*.keystore
+*.p12
+key.properties
+keystore.properties
+
+# Local configuration
+local.properties
+.env
+.env.*
+
+# Generated files
+.gradle/
+.kotlin/
+.idea/
+build/
+*.iml
+captures/
+motion.jsonl
+.externalNativeBuild/
+.cxx/
+*.hprof
+.DS_Store
+Thumbs.db
